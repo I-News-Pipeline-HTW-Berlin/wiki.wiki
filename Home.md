@@ -1,2 +1,3 @@
 # Protokolle
-* Protokoll 9.10.2019
+***
+* [Protokoll_1](https://github.com/I-News-Pipeline-HTW-Berlin/wiki/wiki/Protokoll_1)
