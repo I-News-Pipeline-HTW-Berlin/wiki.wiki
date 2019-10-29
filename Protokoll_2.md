@@ -2,8 +2,8 @@
 
 # Protokoll: I-Newspipeline Projekt
 
-* Datum: 16.10.2019
-* TeilnehmerInnen: alle da
+> * Datum: 16.10.2019
+> * TeilnehmerInnen: alle da
 
 ## Tool: Webcrawler
 * Scrapy (Python Bibliothek) ENTSCHEID FÜR SCRAPY
