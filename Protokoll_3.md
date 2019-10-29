@@ -10,14 +10,14 @@
 * Server ist da
 
 ## Aufgaben bis nächste Woche
-    Ahmad: Protokolle bei github einstellen → WIKI
-    Ahmad: Für festgelegte Seiten herausfinden ob diese immer gleiche Klassennamen vergeben
-    Gärtner: Mongo-DB klären → Antwort bei Slack
-    Damian, Lisa: Lucene → Elastic Search (?)
-    Marie, Laura: Schlagwortclustering mit UIMA
-    Ahmad, Flip: Scrapy
-    bestimmen was ist Relevanz (Begriffsdefinition) → Wie oft wurde etwas geklickt oder wie relevant ist es in Verbindung mit dem Suchbegriff?
-    Scrapy Tutorial anschauen 
+1. Ahmad: Protokolle bei github einstellen → WIKI
+1. Ahmad: Für festgelegte Seiten herausfinden ob diese immer gleiche Klassennamen vergeben
+1. Gärtner: Mongo-DB klären → Antwort bei Slack
+1. Damian, Lisa: Lucene → Elastic Search (?)
+1. Marie, Laura: Schlagwortclustering mit UIMA
+1. Ahmad, Flip: Scrapy
+1. bestimmen was ist Relevanz (Begriffsdefinition) → Wie oft wurde etwas geklickt oder wie relevant ist es in Verbindung mit dem Suchbegriff?
+1. Scrapy Tutorial anschauen 
 
 ## Use-Cases
 1. nach Begriffen suchen (Schlagwortsuche) → auch mit Synonymen des Suchbegriffs
