@@ -34,6 +34,8 @@
 1. Sortierung (nach Datum, Relevanz, Quelle)
 1. eventuell Artikel exportieren (→ Druckerbutton)
 
+![Use Cases](/home/laureslinuxes/Dokumente/Uni/WiSe19-20/Projektstudium/Protokolle/useCases.pdf)
+
 ## Welche Seiten werden gecrawlt?
 * Festlegung Sprache der gecrawlten Seiten (deutsch)
 * taz
