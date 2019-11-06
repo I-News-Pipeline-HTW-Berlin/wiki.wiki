@@ -65,5 +65,5 @@
 
 > * Soweit sinnvoll eigene Arbeitsschritte im Wiki dokumentieren
 
-> * Sitzungsleitung nächste Woche: Rosanna
-> * Protokoll nächste Woche: Phillip
+> * Sitzungsleitung nächste Woche: Phillip
+> * Protokoll nächste Woche: Rosanna
