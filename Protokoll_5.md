@@ -2,15 +2,15 @@
 # Protokoll_5: I-News-Pipeline
 
 > * Datum: 6.11.2019
-> * Sitzungsleitung: Phillip
+> * Sitzungsleitung: Philipp
 > * Protokoll: Rosanna
 > * Laura entschuldigt
 
 # Vorstellung Arbeitsergebnisse
-## Uima - Marie / Phillip / Rosanna:
+## Uima - Marie / Philipp / Rosanna:
 
 - Projekt mit UimaFit in Scala begonnen
-- Phillip: JSON-Parser mit List von Maps von String auf String funktioniert für Crawling-Ergebnis-File von Ahmad (Liste von Dicts)
+- Philipp: JSON-Parser mit List von Maps von String auf String funktioniert für Crawling-Ergebnis-File von Ahmad (Liste von Dicts)
 - Grundstruktur aufbauen
 - Uima benutzt keine Entities, sondern XML Type-Descriptoren. Dazu muss in pom Konfiguration vorgenommen werden, die XML in Klassen umwandelt. Wie geht das mit sbt/Scala? Problem: Extra-Plugin benötigt - jcasgen-Maven-Plugin / Abhängigkeit. Hier kann man nicht einfach Maven-Konfigs übernehmen, sondern muss sie in sbt selbst konfigurieren
 - momentan problematisch: sbt, nicht Scala
@@ -18,7 +18,7 @@
 - Prof. Gärtner: Uima mit Java wäre auch möglich, er befürchtet nur, dass auch mit Maven ähnliche Konfigurationsschwierigkeiten auftreten
 - Prof. Gärtner erinnert sich an Bachelor-Arbeit zum Thema, möchte sie suchen und zur Verfügung stellen
 - weitermachen mit Scala oder zu Maven/ Java wechseln? - Deadline bis Entscheidung setzen: nächste Woche (13.11.)
-- Phillip: mögliche Lösung zum jcasgen: https://www.scala-sbt.org/1.x/docs/Library-Management.html#ivy-configurations
+- Philipp: mögliche Lösung zum jcasgen-Problem: https://www.scala-sbt.org/1.x/docs/Library-Management.html#ivy-configurations
 
 ## Architektur / Struktur - Damian:
 
