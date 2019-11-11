@@ -27,41 +27,34 @@
 - ElasticSearch benötigt weniger Konfigurationen
 - SolR bietet UIMA-Integration. Vorsicht: Konfiguration könnte aufwendig sein!
 - Frontend, das HTTP-Requests annimmt und an SolR weiterleitet. Ohne Rest-Library dazwischen (wie ZooKeeper)? Rest-API extra in Scala konfigurieren - kann so auch restriktiver gestaltet werden. React als Framework
-- Uima als Service?! DKPro!? Geht die Integration mit SolR auch mit UimaFit - uns fehlen die Kofigurations-XML-Dateien, die SolR braucht.. TODO: Damian versucht herauszufinden, ob sein Konzept auch auf UimaFit passt
+- Uima als Service?! DKPro!? Geht die Integration mit SolR auch mit UimaFit - uns fehlen die Kofigurations-XML-Dateien, die SolR braucht.. 
+- TODO Damian: herauszufinden, ob Konzept auch auf UimaFit passt
 - Wo befindet sich Speicher/ DB, die in SolR integriert ist?
 - dank SolR müssen wir uns evtl. nicht mit zweiter DB beschäftigen
+- TODO Damian: SolR Engine aufsetzen
 
-> * Todos / offene Fragen:
+## Scraping - Flip / Ahmad:
+- Ahmad: hat die neuesten Artikel der letzten ~2 Monaten bekommen
+- welche IDs in DB verwenden? URLs als Schlüssel?
+- viele Unterschiede zwischen verschiedenen News-Seiten. längerfristiges Ziel: generischer Code zum Crawlen?
+- wollen wir auch die Archive crawlen? zuerst Crawler alles holen lassen. dann kleine Anwendung, die nur aktuelles crawlt. Basis, die täglich aufgestockt wird
+- TODO Ahmad: Repo "Datenbeschaffung" anlegen mit bisherigem Scraping-Code
+- Output noch kein richtiges JSON? 
+- noch keine Anbindung an MongoDB
+- Seiten zuerst nach Links durchforsten / sammeln und mit DB abgleichen? Um Dopplungen zu vermeiden, nur aktuelles holen
+- Mit welcher Frequenz crawlen? 
+- Wie Server aufsetzen?
+- URL als ID? Vorsicht: URLs können sich ändern, wenn sich Titel des Artikels ändert!
+- Begrenzung vorerst auf 2 Medien
+- Flip: taz
+- Ahmad: sueddeutsche
+- TODOS: Datenbankanbindung, Format, Server aufsetzen
 
-* Textkategorisierung implementieren
-* Frage: benutzen wir Uima oder nicht?
-* Programmteile in Python schreiben?
-
-## Lucene / Elastic Search - Lisa / Damian:
-* Lucene – Problem: Verteilen der indizierten Daten 
-* Lösung: Elastic Search oder Solr nutzen, Lucene in Spark einbinden
-* Elastic Search kann gut in Verbindung mit MongoDB verwendet werden
-* dient dazu, dass wir schneller suchen können
-
-# Schnittstellen / Programmstruktur
-> * Idee: 
--> Scrapen mit Scrapy in Python
--> speichern als json 
--> Serialisierung 
--> Verarbeitung durch Uima 
--> dann speichern in DB
--> Such mit Elastic Search 
-
-* Fazit: muss noch genauer erabeitet werden
+# noch offen: 
+- zweiter HTW-Server für SolR?
+- welche Rest-API: Akka HTTP? (andere Alternativen: s. Protokoll 2)
 
 # Aufgabenverteilung für nächste Woche:
-* UIMA Textkategorisierung: Rosanna, Marie, Phillip, Laura
-* Architektur / Struktur: Damian, Lisa
-* Scraping: Flip, Ahmad (dazu gehört json erstellen, speichern in MDB)
-* Server: Lisa, Damian
-* Searchengine: Lisa, Damian
-
-> * Soweit sinnvoll eigene Arbeitsschritte im Wiki dokumentieren
 
 > * Sitzungsleitung nächste Woche: Ahmad
 > * Protokoll nächste Woche: Marie
