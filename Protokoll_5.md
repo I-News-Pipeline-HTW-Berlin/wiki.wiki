@@ -22,6 +22,8 @@
 
 ## Architektur / Struktur - Damian:
 
+![IMG_20191106_121433](https://user-images.githubusercontent.com/16050267/68583496-970f3200-047d-11ea-8db3-630aea074062.jpg)
+
 - Daten werden in MongoDB persistiert
 - damit SolR Daten durchsuchen kann, brauchen wir einen Connector zwischen SolR und MongoDB. Connector nach batch-Prinzip, läuft nicht permanent
 - ElasticSearch benötigt weniger Konfigurationen
