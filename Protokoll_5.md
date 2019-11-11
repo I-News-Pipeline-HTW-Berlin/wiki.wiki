@@ -1,0 +1,67 @@
+### _[Home](https://github.com/I-News-Pipeline-HTW-Berlin/wiki/wiki)_
+# Protokoll_5: I-News-Pipeline
+
+> * Datum: 6.11.2019
+> * Sitzungsleitung: Phillip
+> * Protokoll: Rosanna
+> * Laura entschuldigt
+
+# Vorstellung Arbeitsergebnisse
+## Uima - Marie / Phillip / Rosanna:
+
+- Projekt mit UimaFit in Scala begonnen
+- Phillip: JSON-Parser mit List von Maps von String auf String funktioniert für Crawling-Ergebnis-File von Ahmad (Liste von Dicts)
+- Grundstruktur aufbauen
+- Uima benutzt keine Entities, sondern XML Type-Descriptoren. Dazu muss in pom Konfiguration vorgenommen werden, die XML in Klassen umwandelt. Wie geht das mit sbt/Scala? Problem: Extra-Plugin benötigt - jcasgen-Maven-Plugin / Abhängigkeit. Hier kann man nicht einfach Maven-Konfigs übernehmen, sondern muss sie in sbt selbst konfigurieren
+- momentan problematisch: sbt, nicht Scala
+- Was ist mit Jens Haase (hat github-Repo mit Scala UimaFit)? Gibt es andere Personen, die uns Fragen zum Thema UimaFit mit sbt beantworten könnten?
+- Prof. Gärtner: Uima mit Java wäre auch möglich, er befürchtet nur, dass auch mit Maven ähnliche Konfigurationsschwierigkeiten auftreten
+- Prof. Gärtner erinnert sich an Bachelor-Arbeit zum Thema, möchte sie suchen und zur Verfügung stellen
+- weitermachen mit Scala oder zu Maven/ Java wechseln? - Deadline bis Entscheidung setzen: nächste Woche (13.11.)
+- Phillip: mögliche Lösung zum jcasgen: https://www.scala-sbt.org/1.x/docs/Library-Management.html#ivy-configurations
+
+## Architektur / Struktur - Damian:
+
+- Daten werden in MongoDB persistiert
+- damit SolR Daten durchsuchen kann, brauchen wir einen Connector zwischen SolR und MongoDB. Connector nach batch-Prinzip, läuft nicht permanent
+- ElasticSearch benötigt weniger Konfigurationen
+- SolR bietet UIMA-Integration. Vorsicht: Konfiguration könnte aufwendig sein!
+- Frontend, das HTTP-Requests annimmt und an SolR weiterleitet. Ohne Rest-Library dazwischen (wie ZooKeeper)? Rest-API extra in Scala konfigurieren - kann so auch restriktiver gestaltet werden. React als Framework
+- Uima als Service?! DKPro!? Geht die Integration mit SolR auch mit UimaFit - uns fehlen die Kofigurations-XML-Dateien, die SolR braucht.. TODO: Damian versucht herauszufinden, ob sein Konzept auch auf UimaFit passt
+- Wo befindet sich Speicher/ DB, die in SolR integriert ist?
+- dank SolR müssen wir uns evtl. nicht mit zweiter DB beschäftigen
+
+> * Todos / offene Fragen:
+
+* Textkategorisierung implementieren
+* Frage: benutzen wir Uima oder nicht?
+* Programmteile in Python schreiben?
+
+## Lucene / Elastic Search - Lisa / Damian:
+* Lucene – Problem: Verteilen der indizierten Daten 
+* Lösung: Elastic Search oder Solr nutzen, Lucene in Spark einbinden
+* Elastic Search kann gut in Verbindung mit MongoDB verwendet werden
+* dient dazu, dass wir schneller suchen können
+
+# Schnittstellen / Programmstruktur
+> * Idee: 
+-> Scrapen mit Scrapy in Python
+-> speichern als json 
+-> Serialisierung 
+-> Verarbeitung durch Uima 
+-> dann speichern in DB
+-> Such mit Elastic Search 
+
+* Fazit: muss noch genauer erabeitet werden
+
+# Aufgabenverteilung für nächste Woche:
+* UIMA Textkategorisierung: Rosanna, Marie, Phillip, Laura
+* Architektur / Struktur: Damian, Lisa
+* Scraping: Flip, Ahmad (dazu gehört json erstellen, speichern in MDB)
+* Server: Lisa, Damian
+* Searchengine: Lisa, Damian
+
+> * Soweit sinnvoll eigene Arbeitsschritte im Wiki dokumentieren
+
+> * Sitzungsleitung nächste Woche: Ahmad
+> * Protokoll nächste Woche: Marie
