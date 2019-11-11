@@ -3,3 +3,5 @@
 * [Protokoll_2](https://github.com/I-News-Pipeline-HTW-Berlin/wiki/wiki/Protokoll_2)
 * [Protokoll_3](https://github.com/I-News-Pipeline-HTW-Berlin/wiki/wiki/Protokoll_3)
 * [Protokoll_4](https://github.com/I-News-Pipeline-HTW-Berlin/wiki/wiki/Protokoll_4)
+* [Protokoll_5](https://github.com/I-News-Pipeline-HTW-Berlin/wiki/wiki/Protokoll_5)
+
