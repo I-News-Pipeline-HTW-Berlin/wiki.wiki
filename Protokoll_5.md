@@ -35,6 +35,8 @@
 - dank SolR müssen wir uns evtl. nicht mit zweiter DB beschäftigen
 - TODO Damian: SolR Engine aufsetzen
 
+- Lisa hat Frontend mit React erstellt
+
 ## Scraping - Flip / Ahmad:
 - Ahmad: hat die neuesten Artikel der letzten ~2 Monaten bekommen
 - welche IDs in DB verwenden? URLs als Schlüssel?
