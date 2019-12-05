@@ -6,19 +6,15 @@ Um die virtuelle Maschie via SSH erreichen zu können, muss man im Netzwerk der 
 
 ## Elasticsearch
 
-Elasticsearch läuft auf der Virtuallen Maschine _solrnews_.
-Elasticsearch wird auf dieser Maschine von dem Nutzer _elasticsearch_ gemanaged.
-
-ElasticSearch liegt dementsprechend im `/home/elasticsearch` Verzeichnis.
+Elasticsearch läuft auf der Virtuallen Maschine _news_.
 
 Der ElasticSearch Prozess wird durch _systemd_ am laufen gehalten.\
-Das Script dafür ist `/lib/systemd/system/elasticsearch.service`.
 
 ElasticSearch ist über den Standardport 9200 erriechbar.  (Die Firewall ist zu beachten)
 
 ## Kibana
 
-Kibana ist ein Visualisierungstool für ElasticSearch-Daten. Kibana liegt im `$HOME` Verzeichnis des local users.
+Kibana ist ein Visualisierungstool für ElasticSearch-Daten.
 
 > Kibana läuft standardmäßig nicht und muss deshalb zur Nutzung selber gestartet werden.
 
@@ -33,5 +29,5 @@ Die nötigen Befehle lauten wie folgt:
 
 Wofür? | Befehle
 -|-
-ElasticSearch von zu Hause | $ ssh -L 9200:localhost:9200 local@solrnews.f4.htw-berlin.de
-Kibana | $ ssh -L 5601:localhost:5601 local@solrnews.f4.htw-berlin.de <br> $ kibana-7.4.2-linux-x86_64/bin/kibana
+ElasticSearch von zu Hause | $ ssh -L 9200:localhost:9200 local@news.f4.htw-berlin.de
+Kibana | $ ssh -L 5601:localhost:5601 local@news.f4.htw-berlin.de <br> $ su <br> $ systemctl start kibana <br> _um KIbana wieder zu beenden: <br> $ systemctl stop kibana
