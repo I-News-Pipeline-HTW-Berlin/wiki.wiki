@@ -35,6 +35,6 @@ Der Job kann editiert werden:
 Durch den Cronjob wird das Skript scrape.sh aufgerufen, welches die Spider startet.
 
 ## References
-[https://scrapyd.readthedocs.io/en/stable/]
-[https://scrapyd.readthedocs.io/en/stable/api.html]
-[https://github.com/scrapy/scrapyd-client#deploying-a-project]
+[https://scrapyd.readthedocs.io/en/stable/](https://scrapyd.readthedocs.io/en/stable/)
+[https://scrapyd.readthedocs.io/en/stable/api.html](https://scrapyd.readthedocs.io/en/stable/api.html
+[https://github.com/scrapy/scrapyd-client#deploying-a-project](https://github.com/scrapy/scrapyd-client#deploying-a-project
