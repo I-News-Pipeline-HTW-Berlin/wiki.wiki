@@ -1,4 +1,5 @@
 
+
 ## Directory
 
 Auf dem Server liegt das Repository unter ```/home/local/crawler```.
@@ -15,8 +16,8 @@ Der Crawler wird mithilfe von scrapyd bzw. dem scrapyd-client deployt. Der Befeh
 ## Starten der Spider
 Nachdem das Projekt deployt wurde, müssen die Spider gestartet werden. Dies geschieht über den Endpunkt, der in scrapy.cfg definiert ist. Über die Kommandozeile können die Spider mit folgenden Befehlen gestartet werden.
 
-```curl http://localhost:6800/schedule.json -d project=inews_crawler -d spider=sueddeutsche```
-```curl http://localhost:6800/schedule.json -d project=inews_crawler -d spider=taz```
+```curl http://localhost:6800/schedule.json -d project=inews_crawler -d spider=sueddeutsche```  
+```curl http://localhost:6800/schedule.json -d project=inews_crawler -d spider=taz```  
 
 Über die Kommandozeile können auch die zuletzt gelaufenen Spider angezeigt werden.
 
@@ -35,6 +36,6 @@ Der Job kann editiert werden:
 Durch den Cronjob wird das Skript scrape.sh aufgerufen, welches die Spider startet.
 
 ## References
-[https://scrapyd.readthedocs.io/en/stable/](https://scrapyd.readthedocs.io/en/stable/)
-[https://scrapyd.readthedocs.io/en/stable/api.html](https://scrapyd.readthedocs.io/en/stable/api.html)
+[https://scrapyd.readthedocs.io/en/stable/](https://scrapyd.readthedocs.io/en/stable/)  
+[https://scrapyd.readthedocs.io/en/stable/api.html](https://scrapyd.readthedocs.io/en/stable/api.html)  
 [https://github.com/scrapy/scrapyd-client#deploying-a-project](https://github.com/scrapy/scrapyd-client#deploying-a-project)
