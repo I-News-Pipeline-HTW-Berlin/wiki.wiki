@@ -1,3 +1,9 @@
+# Protokoll_11: I-News-Pipeline
+
+> * Datum: 18.12.2019
+> * Sitzungsleitung: Laura
+> * Protokoll: Rosanna
+
 Scraping: 
 
 - Flip hat Idee für Logging, muss noch umgesetzt werden
