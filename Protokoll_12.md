@@ -30,17 +30,20 @@ Unterstrich wird von UIMA in processed_articles zu CamelCase verändert, beim Sc
 ## 2. UIMA:
 
 Model wird erst nach UIMA Durchlauf erstellt, nicht währenddessen.
+
 Deswegen hat Marie zwei Pipelines erstellt: 
 1. Model schreiben: IDF-Model (aufgrund aktueller Daten + voriger Models)
 2. Tasks: Lemmas berechnen, most relevant Lemmas, reading time
 
-Departments werden gemapped wie in dem von Laura geschickten JSON
+Departments werden gemapped wie in dem von Laura geschickten JSON.
+
 UIMA-most relevant werden extra gespeichert und nicht zu den gescrapeten Keywords hinzugefügt 
 
 
 ## 3. Backend:
 
-Anbindung an Elatic-Search ausgetauscht, jetzt mit Elastic4S
+Anbindung an Elatic-Search ausgetauscht, jetzt mit Elastic4S.
+
 Kann sich jetzt alle Artikel, einzelne Artikel rausholen, theoretisch auch per author usw.
 alle Routen erreichbar
 
@@ -56,10 +59,10 @@ Philipp braucht Schema, um auf processed-data zuzugreifen statt auf scraped data
 ## 4. Frontend:
 
 Routing eingefügt, manche Endpunkte funktionieren noch nicht. 
+
 NginX läuft, wenn Backend offen ist 
 
-Müsste Security-mäßig verbessert werden
-Wir verändern es zumindest so, dass Frontend nur über htw-VPN erreichbar ist.
+Müsste Security-mäßig verbessert werden. Wir verändern es zumindest so, dass Frontend nur über htw-VPN erreichbar ist.
 
 Braucht: Keywords über Zeit
 
@@ -69,7 +72,8 @@ Braucht: Keywords über Zeit
 Problem: doppelte + dreifache Indizierung
 in Mongo-DB sind alle noch ok, Connector scheint Probleme zu machen
 
-Lisa fragt auf Arbeit nach
+Lisa fragt auf Arbeit nach.
+
 Damian probiert weiter am Plugin bzw schreibt es sonst selbst.
 
 Gerne alle Dateien (mit anonymisierten Passwörtern) in Github
@@ -78,15 +82,16 @@ Gerne alle Dateien (mit anonymisierten Passwörtern) in Github
 ## 6. Präsentation
 
 Freitag 31.1. Präsentation
-20 min Präsentation (Was haben wir gemacht, Struktur, kritische Betrachtung)
-10 min  Systemdemo
-10 min Fragen
-5 min Auf+Abbau
+* 20 min Präsentation (Was haben wir gemacht, Struktur, kritische Betrachtung)
+* 10 min  Systemdemo
+* 10 min Fragen
+* 5 min Auf+Abbau
 
-- nicht alle müssen reden.
-- eventuell anhand von use-case vorstellen
+Nicht alle müssen reden.
 
-- alle Abteilungen (Scraping, UIMA, ...) schreiben schon Stichpunkte zu ihrem Teil, Struktur
+Eventuell anhand von use-case vorstellen
+
+Alle (Scraping, UIMA, ...) schreiben schon Stichpunkte zu ihrem Teil, Struktur
 
 
 ## 7. Features to do  
