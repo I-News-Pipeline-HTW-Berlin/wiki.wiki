@@ -18,7 +18,7 @@ TOPS
 * heise-Scraper läuft, wird mehrere tausend Artikel scrapen
 * ES-Properties müssen noch ersetzt werden --> Damian & Flip
 * Aus Keywords müssen heise und co herausgefiltert werden (departments von heise in keywords)
-* * Mapping in Uima hinzufügen (s.u.)
+  * Mapping in Uima hinzufügen (s.u.)
 * Logging Infos/ Warnungen eingebaut
 * * Warnungen über Zeitverlauf sollten einsehbar sein (v.a. für Hinweis, ob Website umgebaut wurde bei Sueddeutsche etc.)
 * Flip versucht Kibana-Visualisierung
