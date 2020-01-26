@@ -12,3 +12,4 @@
 * [Protokoll_11](https://github.com/I-News-Pipeline-HTW-Berlin/wiki/wiki/Protokoll_11)
 * [Protokoll_12](https://github.com/I-News-Pipeline-HTW-Berlin/wiki/wiki/Protokoll_12)
 * [Protokoll_13](https://github.com/I-News-Pipeline-HTW-Berlin/wiki/wiki/Protokoll_13)
+* [Protokoll_14](https://github.com/I-News-Pipeline-HTW-Berlin/wiki/wiki/Protokoll_14)
