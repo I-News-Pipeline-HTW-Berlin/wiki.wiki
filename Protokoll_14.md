@@ -7,12 +7,12 @@ Protokoll: Rosanna
 
 
 
-##SCRAPING: 
+## SCRAPING: 
 
 - Logging ist online. Logging Infos werden in Collection übertragen, Grafiken mit Kibana möglich. Wer hat Kibana-Erfahrungen?
 - Damian ist Flips Python-Skripts durchgegangen und hat sie executable gemacht. Connector zwischen MongoDB und Elastic Search ist jetzt ausführbar. 
 
-##UIMA:
+## UIMA:
 
 - Heap space Probleme. 9000 Artikel sind da. Danach abgebrochen. Vermutlich weil Model immer größer wird.
 - unterschiedliche Lösungsmöglichkeiten: 
@@ -23,18 +23,18 @@ Protokoll: Rosanna
 - TODO: heise-Artikel in Departments mappen
 - Damian unterstützt UIMA-Team, wenn nötig
 
-##ELASTIC SEARCH:
+## ELASTIC SEARCH:
 
 - Connector läuft täglich
 - TODO: Relations / Queries für most relevant lemmas
 
-##BACKEND:
+## BACKEND:
 
 - API auf neues processed data Schema angepasst. Departments, most relevant lemmas und newspapers funktioniert
 - Query von Lisa implementiert
 - im Frontend Unterseite erstellt, auf der man nach Begriffen suchen kann -- Vorkommen wird dann nach Datum dargestellt. In wie vielen Artikeln kommt Begriff vor? Volltextsuche. TODO: Skalierung. Kann theoretisch auch nach Wochen aggregiert werden oder anderen Zeiträumen
 
-##FRONTEND:
+## FRONTEND:
 
 - Umstrukturierungen
 - jetzt wird richtiger News-Endpunkt genutzt
@@ -43,7 +43,7 @@ Protokoll: Rosanna
 - Fließtext könnte noch formatiert werden
 - TODO: Duplikate zu Departments auf unterschiedlichen Paginations vermeiden
 
-##PRÄSENTATION:
+## PRÄSENTATION:
 
 - Idee von Prof. Gärtner: Unwort des Jahres "Klima-Hysterie" darstellen
 - Damian erstellt Google Präsentation. Damian erstellt ein zweites Dokument für Notizen zur Präsentation
