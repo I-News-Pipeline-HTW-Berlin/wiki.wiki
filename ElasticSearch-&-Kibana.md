@@ -2,7 +2,7 @@
 
 # Die VM erreichen
 
-Um die virtuelle Maschie via SSH erreichen zu können, muss man im Netzwerk der HTW-Berlin sein. Das heißt, man ist entweder vor Ort oder nutzt den VPN der HTW-Berlin (siehe auch: https://anleitungen.rz.htw-berlin.de/de/vpn/).
+Um die virtuelle Maschine via SSH erreichen zu können, muss man im Netzwerk der HTW-Berlin sein. Das heißt, man ist entweder vor Ort oder nutzt den VPN der HTW-Berlin (siehe auch: https://anleitungen.rz.htw-berlin.de/de/vpn/).
 
 ## Elasticsearch
 
@@ -14,9 +14,7 @@ ElasticSearch ist über den Standardport 9200 erriechbar.  (Die Firewall ist zu 
 
 ## Kibana
 
-Kibana ist ein Visualisierungstool für ElasticSearch-Daten.
-
-> Kibana läuft standardmäßig nicht und muss deshalb zur Nutzung selber gestartet werden.
+Kibana ist ein Visualisierungstool für ElasticSearch-Daten und läuft standardmäßig.
 
 ## Zugriff von zu Hause
 
@@ -30,4 +28,7 @@ Die nötigen Befehle lauten wie folgt:
 Wofür? | Befehle
 -|-
 ElasticSearch von zu Hause | $ ssh -L 9200:localhost:9200 local@news.f4.htw-berlin.de
-Kibana | $ ssh -L 5601:localhost:5601 local@news.f4.htw-berlin.de <br> $ su <br> $ systemctl start kibana <br> _um KIbana wieder zu beenden: <br> $ systemctl stop kibana
+Kibana von zu Hause |  $ ssh -L 5601:localhost:5601 local@news.f4.htw-berlin.de <br> 
+
+Falls Kibana nicht läuft:
+$ systemctl start kibana <br>
