@@ -1,6 +1,6 @@
 ## Repository
 
-Das Frontend-Repository liegt unter /home/local
+Das Frontend-Repository liegt unter /home/local. Owner des Directory ist der User local.
 
 ## Build erstellen
 
@@ -12,4 +12,10 @@ Als Web-Server wird nginx verwendet. Die Konfigurationsdatei ist im Miscellaneou
 Die nginx-Konfigurationsdatei ist auf dem Server unter /etc/nginx/conf.d/default.conf abgelegt.
 
 Nginx kann mit folgendem Befehl gestartet werden:
-```sudo systemctl start nginx```
+```systemctl start nginx```
+
+Das Frontend ist unter http://news.f4.htw-berlin.de/ erreichbar.
+
+## Projectstruktur und Dependencies
+
+Die Anwendung ist mit React erstellt worden. Es werden einige Komponenten von [https://material-ui.com/](Material UI) verwendet. [https://reacttraining.com/react-router/web/guides/quick-start](React Router) ist für das Routing eingebunden worden. Die Visualisierung der Suchbegriffe über einen bestimmten Zeitraum erfolgt mithilfe von [https://uber.github.io/react-vis/](react-vis) (Hinweis: react-vis wird seit Januar 2020 nicht mehr weiterentwickelt).
